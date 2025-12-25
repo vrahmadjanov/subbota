@@ -1,0 +1,16 @@
+asyncpg
+email-validator
+fastapi
+httpx
+passlib
+psycopg2-binary
+pydantic
+pydantic-settings
+pytest
+pytest-asyncio
+python-dateutil
+python-dotenv
+python-jose
+python-multipart
+SQLAlchemy
+uvicorn
